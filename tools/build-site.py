@@ -105,7 +105,7 @@ def status_html() -> str:
 
 
 def features_md() -> str:
-    lines = ['# مميزات وِرد الموثّقة', '',
+    lines = ['# مميزات وِرد برو الموثّقة', '',
              'مصدر هذا الملف `tools/features.py`، وهو نفسه مصدر قسم «كل المميزات» في الصفحة.', '',
              '| الحالة | المعنى |', '|---|---|']
     lines += [f'| `{k}` | {v} |' for k, v in STATUS.items()]
@@ -135,8 +135,8 @@ def privacy_html() -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سياسة الخصوصية — وِرد</title>
-<meta name="description" content="سياسة خصوصية تطبيق وِرد: ما يُحفظ على جهازك، وما يُرسل إلى خدمات خارجية عند استعمال بعض الميزات.">
+<title>سياسة الخصوصية — وِرد برو</title>
+<meta name="description" content="سياسة خصوصية تطبيق وِرد برو: ما يُحفظ على جهازك، وما يُرسل إلى خدمات خارجية عند استعمال بعض الميزات.">
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/icon.png" sizes="192x192">
 <link rel="stylesheet" href="assets/css/site.css">
@@ -144,7 +144,7 @@ def privacy_html() -> str:
 .doc h2 {{ color: var(--teal-deep); font-size: 22px; margin: 34px 0 8px; }} .doc p {{ color: var(--ink-dim); }}</style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="./"><img src="assets/img/mark.svg" width="32" height="32" alt="">وِرد</a><nav class="chapters"><a href="./">الصفحة الرئيسية</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="assets/img/mark.svg" width="32" height="32" alt="">وِرد برو</a><nav class="chapters"><a href="./">الصفحة الرئيسية</a></nav></div></header>
 <main class="wrap doc">
 <h1>سياسة الخصوصية</h1>
 <p>هذه السياسة منقولةٌ كما هي من التطبيق.</p>
