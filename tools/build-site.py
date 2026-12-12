@@ -128,7 +128,7 @@ def privacy_html() -> str:
             body.append(f'<h2>{esc(b[3:])}</h2>')
         else:
             text = esc(' '.join(b.split('\n')))
-            text = re.sub(r'([\w.+-]+@[\w-]+\.[\w.]+)', r'<a href="mailto:\1">\1</a>', text)
+            text = re.sub(r'([\w.+-]+@[\w-]+(?:\.[A-Za-z]+)+)', r'<a href="mailto:\1">\1</a>', text)
             body.append(f'<p>{text}</p>')
     return f'''<!doctype html>
 <html lang="ar" dir="rtl">
